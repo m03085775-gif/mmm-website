@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <title>Week 10 | Iris's Learning Journal</title>
+  <link rel="stylesheet" href="stylesheet.css">
+
+  <style>
+    body {
+      margin: 0;
+      background: #faf7f0;
+      color: #444;
+    }
+
+    .week-ten,
+    .week-ten * {
+      box-sizing: border-box;
+    }
+
+    .week-ten {
+      width: 78%;
+      max-width: 1200px;
+      margin: 44px auto 70px;
+      font-family: Arial, sans-serif;
+      font-size: 18px;
+      line-height: 1.65;
+    }
+
+    .week-ten .back-link {
+      display: inline-block;
+      margin-bottom: 20px;
+      color: #65249b;
+      text-decoration: underline;
+    }
+
+    .week-ten h1 {
+      margin: 0 0 24px;
+      color: #92216b;
+      font-family: Georgia, serif;
+      font-size: 28px;
+      line-height: 1.3;
+    }
+
+    .week-ten .journal-box {
+      margin-bottom: 42px;
+      padding: 28px 34px;
+      border: 4px solid;
+      border-radius: 10px;
+      box-shadow: 0 12px 18px rgba(0, 0, 0, 0.07);
+    }
+
+    .week-ten .workshop-box {
+      border-color: #168b99;
+    }
+
+    .week-ten .reflection-box {
+      border-color: #c8cc19;
+    }
+
+    .week-ten .reading-box {
+      border-color: #d58eac;
+      background: #fff7fa;
+    }
+
+    .week-ten h2 {
+      margin: 0 0 18px;
+      font-family: Georgia, serif;
+      font-size: 25px;
+      line-height: 1.3;
+    }
+
+    .week-ten .workshop-box h2 {
+      color: #168b99;
+    }
+
+    .week-ten .reflection-box h2 {
+      color: #858800;
+    }
+
+    .week-ten .reading-box h2 {
+      color: #a84472;
+    }
+
+    .week-ten h3 {
+      margin: 0 0 12px;
+      color: #123f3e;
+      font-family: Georgia, serif;
+      font-size: 21px;
+    }
+
+    .week-ten p {
+      margin: 0 0 18px;
+      text-indent: 0;
+      text-align: left;
+    }
+
+    .week-ten p:last-child {
+      margin-bottom: 0;
+    }
+
+    .week-ten .story-title {
+      color: #123f3e;
+      font-family: Georgia, serif;
+      font-size: 23px;
+      font-style: italic;
+    }
+
+    .week-ten figure {
+      margin: 26px 0;
+    }
+
+    .week-ten .story-map {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid #d9e0df;
+      border-radius: 8px;
+      background: #fff;
+    }
+
+    .week-ten figcaption {
+      margin-top: 12px;
+      color: #555;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .week-ten .question-note {
+      margin: 24px 0;
+      padding: 20px 24px;
+      border-left: 4px solid #b17acb;
+      background: #f1e7f5;
+      color: #59376b;
+      font-family: Georgia, serif;
+      font-size: 21px;
+      line-height: 1.5;
+    }
+
+    .week-ten .concept-entry + .concept-entry {
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid #e8bfd1;
+    }
+
+    .week-ten .source-note {
+      color: #666;
+      font-size: 15px;
+    }
+
+    .week-ten a {
+      color: #65249b;
+      text-underline-offset: 3px;
+    }
+
+    .week-ten a:focus-visible {
+      outline: 3px solid #168b99;
+      outline-offset: 4px;
+    }
+
+    @media (max-width: 650px) {
+      .week-ten {
+        width: 92%;
+        margin-top: 28px;
+        font-size: 16px;
+      }
+
+      .week-ten h1 {
+        font-size: 25px;
+      }
+
+      .week-ten h2 {
+        font-size: 23px;
+      }
+
+      .week-ten .journal-box {
+        padding: 22px 18px;
+        margin-bottom: 28px;
+        border-width: 3px;
+      }
+
+      .week-ten .question-note {
+        padding: 16px 18px;
+        font-size: 19px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="week-ten">
+    <a class="back-link" href="index.html#journal">
+      Back to Weekly Journal
+    </a>
+
+    <article id="week-10">
+      <h1>Week 10 · Interactive Narratives</h1>
+
+      <section class="journal-box workshop-box"
+               aria-labelledby="workshop-heading">
+
+        <h2 id="workshop-heading">
+          What I did in the workshop
+        </h2>
+
+        <p class="story-title">The Missing Ring</p>
+
+        <p>
+          This week's task was to plan an interactive story
+          for Twine. Our group developed a story about finding
+          a missing ring. Instead of arranging every event
+          in a fixed order, we planned choices that would
+          take the reader through different rooms and clues.
+        </p>
+
+        <figure>
+          <a href="week10-story-map.png"
+             target="_blank"
+             rel="noopener">
+            <img
+              class="story-map"
+              src="week10-story-map.png"
+              alt="Branching plan for The Missing Ring.
+                   The reader chooses the bedroom or living
+                   room. A desk list or the dog's testimony
+                   can lead to the kitchen, where the ring
+                   is found. Other branches lead under the
+                   bed, to the sofa, jewellery drawer or garden.">
+          </a>
+
+          <figcaption>
+            Our narrative plan for The Missing Ring.
+            Select the image to view it at full size.
+          </figcaption>
+        </figure>
+
+        <p>
+          The first choice takes the reader to either the
+          bedroom or the living room. In the bedroom, a
+          to-do list offers clues about organising jewellery
+          and cooking dinner. In the living room, the dog
+          provides clues about a metallic sound and the
+          owner watering flowers.
+        </p>
+
+        <p>
+          Two routes lead to the kitchen and the ring being
+          found. Other branches lead to places such as
+          under the bed, the sofa, the jewellery drawer
+          or the garden. The diagram helped us see where
+          the story branches and where separate routes
+          come together.
+        </p>
+      </section>
+
+      <section class="journal-box reflection-box"
+               aria-labelledby="reflection-heading">
+
+        <h2 id="reflection-heading">My reflection</h2>
+
+        <div class="question-note">
+          Choosing a route can change how a story unfolds,
+          even when the ending stays the same.
+        </div>
+
+        <p>
+          Looking at our plan, I can see that choosing the
+          bedroom first gives the reader different information
+          from choosing the living room. A person following
+          the desk clues approaches the kitchen through a
+          record of the owner's actions. Someone following
+          the dog's clue approaches it through something
+          that was heard.
+        </p>
+
+        <p>
+          However, offering choices does not give the reader
+          complete control. Our group still decides which
+          rooms can be visited, what clues are available
+          and where each link leads. The reader chooses
+          within the possibilities we have written.
+        </p>
+
+        <p>
+          The branches that stop at the sofa or under the
+          bed also raise a design question. If these places
+          contain no useful clue, the reader still needs
+          to know what they can do next. In developing the
+          story, I would want to provide a way back or make
+          it clear that a route has reached an ending.
+          Otherwise, a reader might feel stuck because
+          of the design rather than the mystery.
+        </p>
+
+        <p>
+          Including the dog connects the plan to our earlier
+          work on more-than-human perspectives. Its clue
+          introduces hearing as a way of knowing what happened.
+          At the same time, we are people inventing the dog's
+          testimony. Giving an animal a speaking role does
+          not mean we have represented its actual experience.
+          This is something I would want to think about
+          when developing its passage.
+        </p>
+
+        <p>
+          If I developed the plan further, I would ask
+          someone to try it without explaining the routes
+          first. I would watch for unclear choices, missing
+          links and places where they expected to do
+          something the story did not allow. This would
+          help me judge the experience from the reader's
+          position.
+        </p>
+      </section>
+
+      <section class="journal-box reading-box"
+               aria-labelledby="reading-heading">
+
+        <h2 id="reading-heading">
+          Readings and connections
+        </h2>
+
+        <p class="source-note">
+          These connections draw on the concepts introduced
+          in the COMM5780M Interactive Narratives workshop
+          materials.
+        </p>
+
+        <div class="concept-entry">
+          <h3>Cybertext and ergodic literature</h3>
+
+          <p>
+            The workshop introduces Aarseth's (1997) concepts
+            of cybertext and ergodic literature. These help
+            me look beyond the story's words to consider
+            how its organisation affects the reader's
+            progress.
+          </p>
+
+          <p>
+            In our plan, the links determine which passage
+            becomes available next. The reader has to make
+            choices to move through the story. Looking at
+            the diagram therefore tells me something that
+            reading the passages in a list would leave out.
+          </p>
+        </div>
+
+        <div class="concept-entry">
+          <h3>Procedural authorship</h3>
+
+          <p>
+            The workshop uses Murray's (1997) discussion,
+            cited in Salter (2018), to distinguish creating
+            a story system from taking a particular route
+            through it.
+          </p>
+
+          <p>
+            This distinction fits our plan: we design
+            the possible connections, while the reader
+            determines which available route they follow.
+            Their choices shape that particular experience
+            of the story, within the structure we provide.
+          </p>
+        </div>
+
+      </section>
+    </article>
+  </main>
+</body>
+</html>
